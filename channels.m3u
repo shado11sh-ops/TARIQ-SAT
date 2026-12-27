@@ -1,15 +1,4 @@
 #EXTM3U
 #EXTINF:-1,TARIQ TEST
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1,A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1,HT Spor
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1,TRT Spor
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1,TRT Spor Yildiz
-https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1,TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1,TJK TV 2
-https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
+
